@@ -1,0 +1,45 @@
+# SubutAntiCheat Configuration File
+
+# Anti-ESP Settings
+anti-esp:
+  enabled: true
+  # Maximum distance players can see other players through walls (in blocks)
+  max-wall-distance: 32
+  # How often to check for ESP violations (in ticks, 20 ticks = 1 second)
+  check-interval: 10
+  # Hide players behind walls beyond this distance
+  hide-distance: 48
+  
+# Anti-Freecam Settings
+anti-freecam:
+  enabled: true
+  # Maximum distance between player's camera and actual position (in blocks)
+  max-camera-distance: 8
+  # Check interval in ticks
+  check-interval: 5
+  # Kick player after this many violations
+  kick-threshold: 10
+  # Time in seconds to reset violation count
+  violation-reset-time: 60
+
+# General Settings
+general:
+  # Enable verbose logging
+  debug-mode: false
+  # Notify admins of violations
+  notify-admins: true
+  # Alert message prefix
+  prefix: "&c[SubutAC]&r"
+
+# Actions
+actions:
+  # What to do when ESP is detected
+  esp-detection:
+    notify: true
+    # Additional actions: kick, ban (not implemented in basic version)
+    
+  # What to do when Freecam is detected
+  freecam-detection:
+    notify: true
+    teleport-back: true
+    kick-on-threshold: true

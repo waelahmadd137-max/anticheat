@@ -1,0 +1,21 @@
+name: SubutAntiCheat
+version: 1.0.0
+main: com.subut.anticheat.SubutAntiCheat
+api-version: '1.21'
+author: YourName
+description: Anti-ESP and Anti-Freecam plugin for Paper 1.21
+
+commands:
+  subutac:
+    description: Main command for SubutAntiCheat
+    usage: /subutac <reload|stats|toggle>
+    permission: subutanticheat.admin
+    aliases: [sac]
+
+permissions:
+  subutanticheat.admin:
+    description: Access to all SubutAntiCheat commands
+    default: op
+  subutanticheat.bypass:
+    description: Bypass anti-cheat checks
+    default: false
